@@ -18,4 +18,5 @@ Then open http://localhost:8080/health — you should see `{"status":"ok"}`.
 ## Progress
 
 - [x] Day 1 — project setup, app runs, `/health` endpoint
-- [ ] Day 2 — design the chat API
+- [x] Day 2 — chat API contract: request/response DTOs with validation
+- [ ] Day 3 — controller and service with a mock reply
