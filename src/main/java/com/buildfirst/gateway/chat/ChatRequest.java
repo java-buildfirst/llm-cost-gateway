@@ -7,6 +7,6 @@ import jakarta.validation.constraints.Size;
 // what comes in and what goes out change for different reasons.
 public record ChatRequest(
         @NotBlank String model,
-        // Cap the prompt so one huge request can't run up a huge bill.
+        // Cap the prompt so one huge request can't run up a huge bill, you can change this one as you wish
         @NotBlank @Size(max = 4000) String prompt) {
 }
