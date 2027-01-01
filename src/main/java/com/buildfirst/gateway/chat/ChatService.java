@@ -1,13 +1,19 @@
 package com.buildfirst.gateway.chat;
 
+import com.buildfirst.gateway.provider.LlmProvider;
 import org.springframework.stereotype.Service;
 
 @Service
 public class ChatService {
 
-    // Mock for now so the flow works without an API key.
-    // The real model call will replace this later.
+    private final LlmProvider provider;
+
+    public ChatService(LlmProvider provider) {
+        this.provider = provider;
+    }
+
     public ChatResponse chat(ChatRequest request) {
-        return new ChatResponse("This is a mock reply.", request.model(), false);
+        String answer = provider.complete(request.model(), request.prompt());
+        return new ChatResponse(answer, request.model(), false);
     }
 }
