@@ -22,4 +22,5 @@ Then open http://localhost:8080/health — you should see `{"status":"ok"}`.
 - [x] Day 2 — chat API contract: request/response DTOs with validation
 - [x] Day 3 — controller → service, POST /chat returns a mock reply
 - [x] Day 4 — provider interface + fake provider
-- [ ] Day 5 — config + secrets from environment variables
+- [x] Day 5 — config + secrets from environment variables
+- [ ] Day 6 — error handling, request IDs, timing logs
