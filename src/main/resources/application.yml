@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: llm-cost-gateway
+
+server:
+  port: 8080
+
+gateway:
+  provider:
+    # Real key comes from the environment, never from git.
+    # Empty is fine: the fake provider needs no key.
+    api-key: ${LLM_API_KEY:}
+    default-model: ${LLM_DEFAULT_MODEL:fake-cheap}
